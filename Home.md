@@ -22,7 +22,7 @@ Valley
 Valley
 Valley
 
-**$cat one.txt | grep -i "inn*"**
+**$ cat one.txt | grep -i "inn*"**
 System ID,School,Phone,Address,City,State,Zip,Type,Principal
 569,Happy Valley Elementary School,814-555-1212,332 Innovation Boulevard,State College,PA,16801,Elementary,Mr. Jenkins
 570,Happy Valley High School,814-555-1212,328 Innovation Boulevard,State College,PA,16801,High School,Mr. Eric Sparks
