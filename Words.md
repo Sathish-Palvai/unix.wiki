@@ -49,3 +49,23 @@
    * We decided to move to the quiet periphery of the city rather than live in the central area.
    * A long ring road runs around the periphery of the city, which allows better access to all areas.
    * Because the city is so dense and built-up any new buildings must be built on the periphery.
+
+# Nouns
+1. **Savour**: To enjoy an experience as much as possible
+   * I’ve been on a diet for the last 3 months, so this is the first burger I’ve had for a long time.
+I’m going to savour every mouthful!
+   * The man had been imprisoned for more than ten years. After he was released, he savoured
+every moment of his freedom.
+   * We savoured the beautiful view from our hotel balcony, and listened to the sounds of the
+waves.
+   * We savoured the beautiful aromas of the garden. The smell of the flowers, grass and herbs
+was delightful.
+1. **Decipher**: To discover or understand what something means
+   * Detectives are trying to decipher the note that was left at the crime scene. It could be the
+best clue that they have.
+   * The other poker players were trying to decipher his expression, but none of them could
+work out his tactics.
+   * I stared at the strange symbols, unable to decipher what they meant or where they came
+from.
+   * It took hundreds of years to decipher ancient Egyptian hieroglyphs.
+
