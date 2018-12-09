@@ -50,7 +50,7 @@
    * A long ring road runs around the periphery of the city, which allows better access to all areas.
    * Because the city is so dense and built-up any new buildings must be built on the periphery.
 
-# Nouns
+# Verbs
 1. **Savour**: To enjoy an experience as much as possible
    * I’ve been on a diet for the last 3 months, so this is the first burger I’ve had for a long time.
 I’m going to savour every mouthful!
