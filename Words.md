@@ -26,7 +26,46 @@
    * A concise book is short.
    * In his latest book, Krithi gives a concise account of world history, without feeling like you've missed anything 
      important
-
+1. **Amiable**: friendly and pleasant
+   * The mood of the meeting was amiable, and the board of directors soon reached multimillion-dollarar deal.
+   * Your son has grown into a handsome, amiable young man. You must be so proud of him.
+   * I was surprised at how amiable he was, because last time we met he was very rude and
+cold.
+   * The flight attendants greeted us with an amiable smile and showed us to our seats.
+1. **Idyllic**: extremely beautiful, peaceful or happy
+   * The country is dotted with idyllic little villages that take you back in time.
+   * Jane and I spent an idyllic summer in Spain last year. It was heavenly.
+   * Come and take a course at Jacksonville University. Our campus is set on idyllic grounds and
+   * we are just 20 minutes from the city.
+   * Tina: How is married life? Is it the idyllic happiness that you imagined?
+   * Rose: It’s only been a few months since we got married, but so far, so good.
+1. **Conscientious**: working very hard and very carefully
+   * Frank is a conscientious teacher, who treats his students like he does his own children.
+   * Customer: I’d like to complain about the staff here. They don’t seem to value customers.
+   * Manager: I’m very sorry, madam. Our staff are normally very conscientious. What seems to
+be the problem?
+   * I really admire the new boss. He is really conscientious, which gives everyone in the
+company massive motivation.
+   * Somehow Bill attracts success without even trying. He admits himself that he’s not
+conscientious at all, yet he has three successful businesses.
+1. **Misshapen**: not the correct shape
+   * When my grandfather used to work at the chocolate factory, he was given bags of
+misshapen chocolate bars for free because the company couldn’t sell them.
+   * The wise old man wore a misshapen hat on top of his head and walked with a cane.
+   * After the fight, the boxer had two black eyes, a misshapen nose, and a bad cut over his left
+eye.
+   * Robert bought a nice wooden table last week. He got a 30% discount because he pointed
+out that it was slightly misshapen.
+1. **Ubiquitous**: seeming to be everywhere
+   * There are more than 36,000 McDonald's restaurants around the world. It has become a
+ubiquitous sight wherever you happen to be.
+   * The world economy relies so heavily on the ubiquitous nature of the internet that without
+it, many businesses would collapse.
+   * Will: How is the new job?
+   * Neil: Everything is excellent, except for the strict dress code. A suit and tie are ubiquitous in
+the banking industry.
+   * Wind farms are becoming a ubiquitous feature of the country’s coastline. More than 80%
+of its electricity comes from renewable resources.
 
 # Nouns
 1. **Accomplice**: A person who helps a criminal.
