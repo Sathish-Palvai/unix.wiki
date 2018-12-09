@@ -68,4 +68,27 @@ work out his tactics.
    * I stared at the strange symbols, unable to decipher what they meant or where they came
 from.
    * It took hundreds of years to decipher ancient Egyptian hieroglyphs.
+1. Affix: To stick on thing to another thing
+   * Jane is so obsessed with the boyband that she has about 100 posters of them affixed to her
+bedroom walls.
+   * Customer: What should I do with these stickers?
+   * Bank clerk: Please affix them to the application form, then sign your name.
+   * The judge affixed a large badge to the proud winner of the writing contest.
+   * Please affix a large postage label to the package to ensure your delivery arrives on time.
+1. Badger: to keep asking questions or to keep persuading someone
+   * Every time we go to the shop, the children badger me to buy them chocolate and sweets
+   * Please stop badgering me to tidy my room. I’ll do it when I finish this game.
+   * I kept badgering my bank manager to lend me the money to start my business. He finally
+gave me the money, so I can start the business very soon.
+   * Mum: I don’t want to badger you, but you need to do your homework. I’ve asked you twice
+already.
+   * Son: OK mum, I’ll do it now.
+1. Jeer: to shout rude and insulting things at someone
+   * The class bully jeered at the other kids, and was punished by the head teacher as a result.
+   * The politician shouted at the people to stop jeering him, but they responded with more
+insults.
+   * The prisoners jeered every time the prison warden came round to inspect their cells.
+   * Thousands of fans started jeering after the band failed to turn up for the sold-out concert.
+
+
 
