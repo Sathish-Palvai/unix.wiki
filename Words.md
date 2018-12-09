@@ -48,3 +48,4 @@
 1. **Periphery**: The outer edge of an area.
    * We decided to move to the quiet periphery of the city rather than live in the central area.
    * A long ring road runs around the periphery of the city, which allows better access to all areas.
+   * Because the city is so dense and built-up any new buildings must be built on the periphery.
