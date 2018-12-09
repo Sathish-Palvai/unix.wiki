@@ -36,14 +36,15 @@
 1. **Integrity**: Showing honesty and doing what is morally right.
    * I highly recommend Sarah for this job. She has integrity and a passion for her work.
    * The president was voted for by more than 80% of the population. Everyone was certain of the new leaders' integrity.
-   * After living in the country for more than 10 years, I can say that the locals are of great integrity and are extermely friendly.
+   * After living in the country for more than 10 years, I can say that the locals are of great integrity and are extremely friendly.
 1. **Serendipity**: The fact of finding valuable or interesting things by chance or luck.
    * Pure serendipity led me to my dream job of becoming an actor.
    * I found $20 on the ground yesterday, then another $50 this morning. This kind of serendipity doesn't come along often enough
-   * I can't believe it. I got offered the very first job I applied for! I start from next week. That's serendipity for you. well done!
+   * I can't believe it. I got offered the very first job I applied for! I start next week. That's serendipity for you. well done!
 1. **Fracas**: a noisy fight or argument.
    * We heard a fracas outside and ran to see what the problem was.
    * The football players got into a little fracas on the pitch, but it was nothing too serious.
+   * The fracas among the company chiefs continued as they disagreed over whether to sell the company or refuse the offer.
 1. **Periphery**: The outer edge of an area.
    * We decided to move to the quiet periphery of the city rather than live in the central area.
    * A long ring road runs around the periphery of the city, which allows better access to all areas.
