@@ -26,3 +26,16 @@
    * A concise book is short.
    * In his latest book, Krithi gives a concise account of world history, without feeling like you've missed anything 
      important
+
+
+# Nouns
+1. **Accomplice**: A person who helps a criminal.
+   * The gunman has been arrested, but police are still searching for his accomplice.
+1. **Integrity**: Showing honesty and doing what is morally right.
+   * I highly recommend Sarah for this job. She has integrity and a passion for her work.
+1. **Serendipity**: The fact of finding valuable or interesting things by chance or luck.
+   * Pure serendipity led me to my dream job of becoming an actor.
+1. **Fracas**: a noisy fight or argument.
+   * We heard a fracas outside and ran to see what the problem was.
+1. **Periphery**: The outer edge of an area.
+   * We decided to move to the quiet periphery of the city rather than live in the central area.
