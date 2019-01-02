@@ -1,6 +1,6 @@
 # Adjectives
 1. **Alacrity**: with speed and enthusiasm
-   * After Sam asked his girlfriend to marry him, she accepted with **alacrity **and began to cry
+   * After Sam asked his girlfriend to marry him, she accepted with **alacrity**and began to cry
      with tears of happiness.
    * The gun sounded and the runners began the race with **alacrity**.
    * Employee: Why aren’t you extending my contract? What did I do wrong?
@@ -15,7 +15,7 @@
      listens to her every word.
    * I highly recommend Winston Churchill’s autobiography about his early life. It’s full of
      fascinating **anecdotes**.
-   * Michael’s wedding speech was full of lovely aneco tes about his wife, his family and his
+   * Michael’s wedding speech was full of lovely **anecdotes** about his wife, his family and his
      friends.
 1. **conjecture**: a guess about something without any evidence.
    * The story about Ken being appointed the CEO of the company isn't simply **conjectured**. I’m
@@ -24,5 +24,5 @@
      to be certain of what happened.
    * The damaging stories that were printed in the paper about the celebrity were pure
      **conjecture**, not fact.
-   * Experts made various **conjectures **about the result of the game, but none of them was close
+   * Experts made various **conjectures**about the result of the game, but none of them was close
      to predict what actually happened.
