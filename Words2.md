@@ -1,4 +1,4 @@
-# Adjectives
+# Nouns
 1. **Alacrity**: with speed and enthusiasm
    * After Sam asked his girlfriend to marry him, she accepted with **alacrity**and began to cry
      with tears of happiness.
