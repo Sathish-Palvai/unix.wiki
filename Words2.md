@@ -26,3 +26,21 @@
      **conjecture**, not fact.
    * Experts made various **conjectures**about the result of the game, but none of them was close
      to predict what actually happened.
+1. **Skirmish**: a small fight or argument
+   * Even though there is a minor **skirmish** every now and then, the country has remained
+     relatively peaceful since the end of the war.
+   * Lee: What happened between you and Harry last night? He seemed really angry.
+   * Fred: Oh, it was just a little **skirmish**. We said sorry afterward and made up.
+   * After the controversial leader took over, **skirmishes** broke out around the country between
+     rival groups.
+   * There was a short **skirmish** between the rival coaches before the highly-anticipated match
+     began.
+1. **Zeal**: great energy, effort, and enthusiasm
+   * We quaffed down the drinks with **zeal** after we found out that we had won the jackpot on
+     the lottery.
+   * In his **zeal** for making money, George lost all his integrity and became a very different man.
+   * This company prides itself on the **zeal** and passion of its workers. Everyone’s role is vital to
+     the success.
+   * Mum: My son is an avid tennis player. He says he wants to become the best player in the
+     world one day.
+   * Friend: You have to admire his **zeal** and determination.
