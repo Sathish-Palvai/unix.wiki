@@ -10,7 +10,7 @@
      team’s Super Bowl win.
 1. **Anecdote**: a short, interesting or funny story about something someone has done
    * Our university professor, Mr. Simon, is fascinating to listen to. His lectures are full of
-     interesting anecdotes.
+     interesting **anecdotes**.
    * Katie has a real talent for telling **anecdotes**. Once she starts, anyone who’s in the room
      listens to her every word.
    * I highly recommend Winston Churchill’s autobiography about his early life. It’s full of
