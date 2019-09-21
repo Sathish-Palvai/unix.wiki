@@ -9,7 +9,7 @@ From man comm:
 `-1     suppress column 1 (lines unique to FILE1)`
 `-2     suppress column 2 (lines unique to FILE2)`
 
-### GREP Command
+### USING GREP Command
 grep command you need to add -x option to match the whole line as a matching pattern. The F option is telling grep that match pattern as a string not a regex match.
 
 `grep -Fxf file1 file2`
