@@ -1,23 +1,48 @@
-To find available memory in Linux based operating systems.
+NAME
+       free - Display amount of free and used memory in the system
+SYNOPSIS
+       free [options]
+DESCRIPTION
+       free displays the total amount of free and used physical and swap memory in the system, as well as the buffers and 
+       caches used by the kernel. The information is gathered by parsing /proc/meminfo. The displayed columns are:
+
+       total  Total installed memory (MemTotal and SwapTotal in /proc/meminfo)
+
+       used   Used memory (calculated as total - free - buffers - cache)
+
+       free   Unused memory (MemFree and SwapFree in /proc/meminfo)
+
+       shared Memory used (mostly) by tmpfs (Shmem in /proc/meminfo, available on kernels 2.6.32, displayed as zero if not available)
+
+       buffers
+              Memory used by kernel buffers (Buffers in /proc/meminfo)
+
+       cache  Memory used by the page cache and slabs (Cached and Slab in /proc/meminfo)
+
+       buff/cache
+              Sum of buffers and cache
+
+       available
+              Estimation  of  how  much  memory  is  available  for  starting  new applications, without swapping. Unlike the data provided by the cache or free fields, this field takes into account page cache and also that not all
+              reclaimable memory slabs will be reclaimed due to items being in use (MemAvailable in /proc/meminfo, available on kernels 3.14, emulated on kernels 2.6.27+, otherwise the same as free)
+
 
 Usage:
  free [options]
 
 Options:
- -b, --bytes         show output in bytes
- -k, --kilo          show output in kilobytes
- -m, --mega          show output in megabytes
- -g, --giga          show output in gigabytes
-     --tera          show output in terabytes
- -h, --human         show human-readable output
-     --si            use powers of 1000 not 1024
- -l, --lohi          show detailed low and high memory statistics
- -t, --total         show total for RAM + swap
- -s N, --seconds N   repeat printing every N seconds
- -c N, --count N     repeat printing N times, then exit
- -w, --wide          wide output
+ `-b, --bytes         show output in bytes`
+ `-k, --kilo          show output in kilobytes`
+ `-m, --mega          show output in megabytes`
+ `-g, --giga          show output in gigabytes`
+     `--tera          show output in terabytes`
+ `-h, --human         show human-readable output`
+     `--si            use powers of 1000 not 1024`
+ `-l, --lohi          show detailed low and high memory statistics`
+ `-t, --total         show total for RAM + swap`
+ `-s N, --seconds N   repeat printing every N seconds`
+ `-c N, --count N     repeat printing N times, then exit`
+ `-w, --wide          wide output`
+  `   --help     display this help and exit`
+ `-V, --version  output version information and exit`
 
-     --help     display this help and exit
- -V, --version  output version information and exit
-
-For more details see free(1).
