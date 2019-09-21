@@ -1,4 +1,4 @@
-**Every computer is connected to network internally or externally for the purpose of exchanging information. Network troubleshooting and configuration are essential parts of and network administration. The networking commands enable you to quickly troubleshoot connection issues with another system, check the response of another host, etc.**
+**Every computer is connected to network internally or externally for the purpose of exchanging information. Network troubleshooting and configuration are essential parts of network administration. The networking commands enable you to quickly troubleshoot connection issues with another system, check the response of another host, etc.**
 
 **Hostname**: To view the hostname (domain and IP address) of the machine and to set the hostname.
 
