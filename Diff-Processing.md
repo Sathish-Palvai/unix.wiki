@@ -28,3 +28,5 @@ This strategy is very useful when the two directories to be compared are not in 
 Another good way to do the job is using Git’s diff command (may cause problems when files has different permissions -> every file is listed in output then):
 
 `git diff --no-index dir1/ dir2/`
+
+`ssh user@remote_host "cat remote_file.txt" | diff - local_file.txt`
